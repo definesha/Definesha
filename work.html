@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work — Ajmsl Sha</title>
+  <meta name="description" content="Gallery of 3D renders, electronics, artwork, video and photo projects.">
+  <link rel="canonical" href="https://definesha.com/work.html">
+  <meta property="og:title" content="Work — Ajmsl Sha">
+  <meta property="og:description" content="Gallery of 3D renders, electronics, artwork, video and photo projects.">
+  <meta property="og:url" content="https://definesha.com/work.html">
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav"><div class="wrap">
+    <a class="logo" href="index.html">Ajmsl Sha<span>.</span></a>
+    <nav id="menu" aria-label="Main"><a href="index.html">Home</a><a href="work.html" aria-current="page">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="motion" aria-label="Pause background animation" aria-pressed="false">❚❚</button>
+      <button class="icon-btn" id="theme" aria-label="Switch colour theme">◐</button>
+      <button class="icon-btn" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </div></header>
+  <main id="main">
+    <section class="wrap page-head">
+      <p class="eyebrow">Portfolio</p><h1>My work</h1><p class="lead">Choose a category, then select any item to see it larger.</p>
+    </section>
+    <section class="wrap"><div class="filters" role="group" aria-label="Filter work"><button data-filter="all" aria-pressed="true">All</button><button data-filter="3d" aria-pressed="false">3D</button><button data-filter="electronics" aria-pressed="false">Electronics</button><button data-filter="art" aria-pressed="false">Artwork</button><button data-filter="video" aria-pressed="false">Video</button><button data-filter="photo" aria-pressed="false">Photo</button><button data-filter="software" aria-pressed="false">Software</button></div>
+      <div class="gallery" id="gallery"></div>
+      <p id="empty" hidden>Nothing in this category yet.</p>
+      <noscript><p>Please turn on JavaScript to see the gallery.</p></noscript></section>
+    <section class="wrap"><div class="cta reveal">
+      <div><h2>Have a project in mind?</h2><p>Tell me what you need and when you need it.</p></div>
+      <a class="btn primary" href="contact.html">Start a conversation</a>
+    </div></section>
+  </main>
+  <footer><div class="wrap foot">
+    <p>© <span id="year">2026</span> Ajmsl Sha · definesha.com</p>
+    <p><a href="mailto:hello@definesha.com">Email</a><a href="https://github.com/YOUR-USERNAME">GitHub</a><a href="https://youtube.com/@YOUR-CHANNEL">YouTube</a><a href="https://instagram.com/YOUR-USERNAME">Instagram</a></p>
+  </div></footer>
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/background.js"></script>
+</body>
+</html>
